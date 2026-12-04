@@ -10,7 +10,7 @@ Me chamo Albert Henrique Rodrigues de Almeida, atualmente tenho 19 anos e sou na
 ### 🌐 Conecte-se Comigo
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/albert-henrique-b9453b358">
+    <a href="https://www.linkedin.com/in/albert-henrique-dev">
         <img 
             alt="LinkedIn" 
             title="Conecte-se no LinkedIn" 
