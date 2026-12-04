@@ -24,21 +24,6 @@ Me chamo Albert Henrique Rodrigues de Almeida, atualmente tenho 19 anos e sou na
             src="https://img.shields.io/badge/instagram-Siga--me-purple?style=for-the-badge&logo=instagram"
         />
     </a>
-    <a href="https://github.com/alberthr-dev?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/alberthr-dev?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"
-        />
-    </a>
-    <a href="https://github.com/alberthr-dev?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/alberthr-dev?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
 
 ### 🤖 Linguagens e Tecnologias
 
